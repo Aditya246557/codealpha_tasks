@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(125deg, rgb(133, 69, 12),white , rgb(86, 26, 86));
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0e0e0e;
+    font-size: 50px;
+    
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.image-box{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor:pointer;
+    background:white;
+}
+
+.image-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:transform 0.5s ease,
+               filter 0.5s ease;
+}
+
+/* Hover Effect */
+.image-box:hover img{
+    transform:scale(1.1);
+    filter:brightness(80%);
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .image-box img{
+        height:200px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .image-box img{
+        height:220px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Nature</h1>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2RgoNrHq5hpbqCfDLHT40jaHr65jZK9ciKA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCzMtQgBY6fng0NbOvf77W24Y1jIZFed0Bww&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://t3.ftcdn.net/jpg/00/49/54/56/360_F_49545683_bjOhdVIb84WtodAaXYLUTit3KjM0r0DJ.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://sustainablehospitalityalliance.org/wp-content/uploads/2024/04/Nature-Positive-Travel-Tourism-in-Action-April-2024_Page_01_Image_0001-e1713779436322.png" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://store-images.s-microsoft.com/image/apps.26620.13682773009232620.62a18cea-40b3-43f1-811b-46ef9d15331b.96a2c700-d04f-4128-b94c-596de2c4cc83?h=1280" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDeOeFqwxjInLSfc6A94f-WX0IuewP_mbNgg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJnqt4lofA2SSl4Z0VQt9-TV-IKp4RJeYXDA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5MfTikD5sshtOllyQIs67wsL2b59IBLajFg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS9_aAxeW7V9BqFaLPhF7A5H7KnP2VQL53Ww&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/079/114/454/small/stunning-winter-landscape-with-snowy-mountains-and-reflective-lake-free-video.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/1317323736/photo/a-view-up-into-the-trees-direction-sky.jpg?s=612x612&w=0&k=20&c=i4HYO7xhao7CkGy7Zc_8XSNX_iqG0vAwNsrH1ERmw2Q=" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://st4.depositphotos.com/1076504/38017/i/450/depositphotos_380173012-stock-photo-silent-forest-spring-beautiful-bright.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://cdn.create.vista.com/api/media/small/231602708/stock-photo-dark-forest-background-morning-summer-forest-morning-light-forest" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJUTLlTiuYwB_qYaEy4eWLbdECCy0_MuPvMA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://t3.ftcdn.net/jpg/18/72/24/00/360_F_1872240080_sMRKqvlK8YgWF6hRxbaFmQ6yqJ9hqkPa.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://t3.ftcdn.net/jpg/02/88/73/34/360_F_288733450_JhCzDnowWFyz8xzgSXDWVwGlfjHV5NHF.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNzHSRMe2ERHLmz5cPqqEZ0_qe2UryU5PcA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://rukminim2.flixcart.com/image/480/480/xif0q/poster/h/t/n/medium-vposter1123450-winter-landscape-snowy-mountains-village-original-imagka7mw7r2qzth.jpeg?q=90" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90pcPx3jOj38GAvAOBoS2C2QHSYa3FSTqtA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://www.mindjournals.com/cdn/shop/articles/how-nature-can-improve-your-mental-health-528233_1.jpg?v=1711545620" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiF9mfn4JVcGGtNOa8B2x3IfgbKzc-mr6Tzw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY_z9VjJL5uDSAg4xrunUi8B7Zns3Fes7Myw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStTh66UFRWH_zMJBR6DL6dlthnlL4tGzSUqw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2uk4FNGHILDu8ZJ0pxofdcT3br23iWV7HmA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://t4.ftcdn.net/jpg/02/91/24/27/360_F_291242770_z3XC7rJB1Mvc5jVMsEY9Dx2xMrX4sxUi.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://wallartprints-bt.myshopify.com/cdn/shop/files/smoky-mountains-nature-pictures-98808177.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB7RyJkhq59tCvJwOdQa0fGQP0NU8f2a6tsQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc1r3RiZl9twKczpb2FwnOCtm0UtmQgCjeAw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq8mMrC-3xq-SAqqcGB_yZuDAAM668GWcyOw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmVf3luO-0z0LxccsCN8vJu-kcBntKVroIpA&s" alt="">
+            </div>
+
+            
+        </div>
+    </div>
+
+    
+</body>
+</html>

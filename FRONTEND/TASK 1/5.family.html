@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(125deg, rgb(133, 69, 12),white , rgb(86, 26, 86));
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0e0e0e;
+    font-size: 50px;
+    
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.image-box{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor:pointer;
+    background:white;
+}
+
+.image-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:transform 0.5s ease,
+               filter 0.5s ease;
+}
+
+/* Hover Effect */
+.image-box:hover img{
+    transform:scale(1.1);
+    filter:brightness(80%);
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .image-box img{
+        height:200px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .image-box img{
+        height:220px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Family</h1>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/1456813780/photo/cheerful-multi-generation-family-standing-back-to-back-at-park.jpg?s=612x612&w=0&k=20&c=-lYN5xHo9GNUrpjffuEReIihtIiGelj6HHIFWKQkliM=" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/1473468869/photo/group-of-happy-people-with-senior-citizens-at-park.jpg?s=612x612&w=0&k=20&c=xROHNPZDpatj3V_XaVwZjthyC0HhT0FVSevcXsmI_xo=" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://img.magnific.com/premium-photo/indian-kids-with-parents-grandparents-sitting-isolated-white-background-studio-shot_466689-44936.jpg?w=360" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://c8.alamy.com/comp/2A7JFRP/group-of-big-families-members-sitting-on-grass-together-and-fists-hand-winning-success-celebration-in-courtyard-of-their-house-2A7JFRP.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://jcpportraits.com/wp-content/uploads/2025/08/254-008-JCP-Generational-Photography-Gallery-Image-2.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlx6kPhINiSZvh4gdVmZ3FxkTdP3xXpT5Rtg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://dazzlinginsights.com/wp-content/uploads/2020/04/Post_1-862x575.jpeg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSabICfmCfLgQs9O5yX0fK6EZ9YzBSzKNvJUw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://www.unsw.edu.au/content/unsw-sites/au/en/newsroom/news/2024/08/nearly-one-in-three-children-growing-up-in-non-conventional-family-households/_jcr_content/root/responsivegrid-layout-fixed-width/responsivegrid-full-top/image-full-width.coreimg.82.1170.jpeg/1723763542056/2024-08-families-report.jpeg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://raisingchildren.net.au/__data/assets/image/0017/48320/blended-families.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRohwzK4DSvnh-Mq8dB7fOZlJA1JEl9Za87dA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHzHebXdEqE_pgaMOitcGk3jpsGtI4Q2MbTw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3-gBCKLJqMkAHyuxsGlZNXaSgSWtyKQdy6w&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://learningliftoff.com/wp-content/uploads/2016/09/Step-Families.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpkw0sW78h9K3iAOkXR0J-wl7iVf0nqXvwGg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_NjmBNgY1FmeHwq68b5iSi6rd_HyD7Vh_1w&s" alt="">
+            </div>
+
+             <div class="image-box">
+                <img src="https://img.magnific.com/free-photo/happy-black-parents-with-kids-making-video-call-smart-phone-home_637285-11501.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/1272542113/photo/laughing-multiracial-couple-enjoying-watching-television-funny-films-with-kids.jpg?s=612x612&w=0&k=20&c=N17XvJ64DnWIizVIVygUc6KAlV8zg7c4N6qmLK_lsgA=" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/2172316543/photo/daughter-showing-drawings-to-her-indian-family-at-home.jpg?s=612x612&w=0&k=20&c=jAcWAjsSSiXNB_KekyMEWpyN3Mv4OIVkZZjg8vcXpNI=" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/1675603881/photo/cheerful-family-enjoying-in-a-movie-at-home.jpg?s=612x612&w=0&k=20&c=NCjeSOYa6vcwY1mRxjCQHy8P3nrEI333g3Sk0XTqhz8=" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://media.istockphoto.com/id/1127585776/photo/portrait-of-nice-cute-adorable-attractive-cheerful-cheery-positive-funny-people-mom-dad.jpg?s=612x612&w=0&k=20&c=NKRQo7hmrvSiLOEjXof1D6N63to6g6nM_EKUCbtLqCY=" alt="">
+            </div>
+
+           
+
+
+        </div>
+    </div>
+
+    
+</body>
+</html>

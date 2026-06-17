@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(125deg, rgb(133, 69, 12),white , rgb(86, 26, 86));
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0e0e0e;
+    font-size: 50px;
+    
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.image-box{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor:pointer;
+    background:white;
+}
+
+.image-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:transform 0.5s ease,
+               filter 0.5s ease;
+}
+
+/* Hover Effect */
+.image-box:hover img{
+    transform:scale(1.1);
+    filter:brightness(80%);
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .image-box img{
+        height:200px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .image-box img{
+        height:220px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Flowers</h1>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+             <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRddKSjPqpu2H8NqnDd7j6Ll5_aEXu2YvN-7fV2FLFBQA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6KUtFpusJvVovgmD7iiXuY-HfRKn2FgtEKKg4dCy4KA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnqJYA_7wcljGemL9vjhOqfLsN3fWR_vU6S29P1HUME4z0g-aMbmPTJcM&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-_trawVQKcHW8G_b5Roiy1hS7w5q9kr35h-KEmAYehti8rcpf1qq8Sbs&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrZ8_T1gZyIsTKl4XBZmtZ6GYMb9UNNSf3kF3uBxHdWwi7hxNlcUPTFE&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/a8/b5/a7/a8b5a7c128be55a7b4699fe83f9fb3cd.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeujX6Twhl8YxPpLTCPU9QjMwT6ts-xTUOS4oJNC25HDAM3W4mYmvpknKi&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXcv4OvjD8eyTxCmVslZ09kAX8gHXUloKnxzM_Orwmw2i2jQ_qaW9x_Lc&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WRqF_NC_lbhOJXrcJkPhQ-j477ezeRE6kDq0hYtSweaJV5O2ZBylDRWR&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLyz_iwHidCLvoPYcp7abG3lFfng8rFk92VScjr3TFsA&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDhIgvLPXuINedapT2fBBvIp6VYQdMpvEQg-VO2pTXMBtVwKfyhtxYSmkT&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVqg7Wndpvum2BZEZ-E3v9Dq2BbeUTfvpkjA7ztOhpICqKgHE8kD4jHYg&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm5E_PsmFVcRflhMU4jNDdHxV5Q9uLFXG8AIdOptMiczcOF6xrT_wSKKE&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzi2M1HskOGJXW_cOAxXtk1ptHs1yGmpDXeslqZWMxMA&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYI_p1xhF03YPgheos0Ep6BExLgxYnLrslBwBGy-_wlSw4ht11x3gbUOs&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ilwrdz7TdpllkvxD8bj3WambPChuYnko20P3-sfzuDv3PovaUOqyqQBV&s=10" alt="">
+            </div>
+
+             <div class="image-box">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/unique-flowers-chocolate-cosmos-67aa7d94b2698.jpg?crop=0.534xw:1.00xh;0.228xw,0&resize=980:*" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX54_bXuT8tRurB1gWgVS9XqcOWziJeG9VM1oTc_laEw&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUzsAfvGTHudS4fGk_4c1_HQgGRVrfs7go1lMqRQaDw4eY3Q2-1V1FgyI&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvkhOIhxgEZSMnTNhdNGsTQ8QjHPgXJ5R7ooEFFfwsXg&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTR8zWO29CIIDjT_86C-Vl5GTPqI_uep35zL5fcik0gA&s=10" alt="">
+            </div>
+
+            
+        </div>
+    </div>
+
+    
+</body>
+</html>

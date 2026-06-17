@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(125deg, rgb(133, 69, 12),white , rgb(86, 26, 86));
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0e0e0e;
+    font-size: 50px;
+    
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.image-box{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor:pointer;
+    background:white;
+}
+
+.image-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:transform 0.5s ease,
+               filter 0.5s ease;
+}
+
+/* Hover Effect */
+.image-box:hover img{
+    transform:scale(1.1);
+    filter:brightness(80%);
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .image-box img{
+        height:200px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .image-box img{
+        height:220px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Animals</h1>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+            <div class="image-box">
+                <img src="https://cdn.britannica.com/94/494-050-A674AD3A/Fallow-deer-dama-dama.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://images.unsplash.com/photo-1598755257130-c2aaca1f061c?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2lsZCUyMGFuaW1hbHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://assets.cntraveller.in/photos/65d87904d224970ac4f465cc/16:9/w_1024%2Cc_limit/COVER-BABY-ANIMALS.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdEpPi8Xx7-5XkP2Ch9TX_pqkUe4BmARMLaA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREDPp1-pC4zFRX8GlRdQBv2dJhbsohFlHMgA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/069/359/022/small/horse-galloping-freely-across-golden-field-wild-animal-in-motion-photo.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://cdn.pixabay.com/photo/2018/04/23/14/23/giraffe-3344366_640.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://i.natgeofe.com/n/29712b3c-fce4-4bbc-99fe-de3a01033e38/01_pod-best-animals.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://images.unsplash.com/photo-1575550959106-5a7defe28b56?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YWZyaWNhbiUyMHdpbGRsaWZlfGVufDB8fDB8fHww" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhgrgJqrziV01gYjX-phBkHbs50vSkxAMt_A&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHD9g-9YZQEGjSuLukOdJ4X74un3zZamo7uw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTxBnWPRnDdfonW4DVIvgbipcSzY5Tvr0TtQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlbPffBMCPBx-4Jief921mGj_iIOde40ZEyg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://www.responsibletravel.com/imagesClient/S_143226.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvjwYRQi-QMAxm5wnkVNys0LnN6ZBvOY96GA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkaxXHS64C9fxwlZClLWD4G0ILQGleEAsaog&s" alt="">
+            </div>
+
+             <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3tTxmb_L4ERJtGQW2lBrY-DK7UeRLCc_Nhw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1280x853+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F83%2Fff%2F9f86c0294cc4b61799d100a883cd%2Fkarine-aigner-wildlife-photographer-of-the-year.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLUpfhLcAqa5cd22j8eGM9uK7WkJgknmkIcw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://ichef.bbci.co.uk/news/480/cpsprodpb/11A0A/production/_109220227_body_yongqing-bao.jpg.webp" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpuP8Qb0JTqPT110dOfCtx459QG1nA2zARoQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCmJLpBN6XPOvz_MFxHf6po2Y9KBNPvreDA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrMs9-LP2MFH49hLGY3PvuaxpI9XGnMPMCDQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_sd0NzCL0gudj3BpJZcqect7zgYPqguXdg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_SMN8k9xK1zc3BGVInUQR4DGNevsyetCt3Q&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://static.boredpanda.com/blog/wp-content/uploads/2025/02/wildlife-photography_wide-WideImage_16-9-67a37a8262afb.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwchkSLAG-8QD-RuraL_whCwGM1e-bWmR4pw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzCiDSzAOTXAajRuWuErAk7bAC5qKhOj5VvA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhQOa6wHuYi9C6t7UxRwJ5pBPIokzzgUF2Q&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ2_Tp-1jWneZre69pq4xn-pMwHJkT-Vc9WQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBZsbFnw8xdM_eNQakU_ixXaSHm6eAXaqZgg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvRquEUQZCjjWmoQIxA51pQK_n3e4qKkUHbA&s" alt="">
+            </div>
+
+        </div>
+    </div>
+
+    
+</body>
+</html>

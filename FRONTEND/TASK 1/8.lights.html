@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lights</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(125deg, rgb(133, 69, 12),white , rgb(86, 26, 86));
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0e0e0e;
+    font-size: 50px;
+    
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.image-box{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor:pointer;
+    background:white;
+}
+
+.image-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:transform 0.5s ease,
+               filter 0.5s ease;
+}
+
+/* Hover Effect */
+.image-box:hover img{
+    transform:scale(1.1);
+    filter:brightness(80%);
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .image-box img{
+        height:200px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .image-box img{
+        height:220px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Lights</h1>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+             <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQG3BgGqJHXHIEu8wDSkFEjHd6seLQjEGR7di0SaZs8A&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi3HQfww-6sDWgxj5PrqsnAhlGsEylZ0NsrUsfR2emgQ&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmbfaCUgDBZ36GLJ-GvlkmXxnFZYRx405GvNlT9djynA&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvD5FLSs7MdZQdVET5T6USgTWVgX-6xhu0hTnZBGcbVfBZCzFiJKt6fLE&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNhA2MikSCGSFq0cMlRGxfIVe5e_bZAV0t-JrgIJSDNg&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt26gLSjvHm0zgA9ULwI4lSZD-IYpvdoXzB16itayAICeCHWKLdVHzqvA&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt5hOC7FojliHzQHHGl-y7SqEvf1cUX0tUPJPcaQgPE0cMp0mrSgUnG7Yt&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXj6-99_Ux7AOvOLyvPMPNmQpPkpvM2kJE8IF7aVn2ag&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjznn98rdf4TY-XR3zjMpZAGisBXLCLRwyhdo5W3VYATccOjQ4KtsNdG4O&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6L2BoqXN5IjacPASeKkqVDqQ85VtUBUmW9Ho3WQ5_iyrZW8yVZtY_QZ8&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-1fhR9jThi7jkw7eXWeW-hzORNSBfbzAupDGYzBT9Yoh_s-_y3lQ303e1&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCu36UCH5B3B0n2r18VsIh0cWd6h3Oznb684qB-XO_iRA6RpJvyJm5DXQ7&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxkkgt4DOEJFvYxV-xk2HF2qwIZGfapin8vk9Ix8KqbA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmC6PenlZ6ZsgYP-V5I6DSadGo4BgIbFcJ53KOE253OUyfzJkXyHaVWwm4&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqWaAxBXdjlMF1RStk1ZNatBA4LUNULHiU3Zk2XhvyPQ&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtz4bSR5hNnpS43WEklY0Ff1JfMPGwXncZ0OfRH-m7DQ&s=10" alt="">
+            </div>
+
+             <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTKWLSntvQoWM-mDmX4wFX6PWODnLdwHvn98mjAOwsWw&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQip8_c4RUeVUti-frUPHSic1otQpjs0W6g-pLihh7kqw&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwCzVB4kE0m0oOZCQ8cx1xJGseWoLPc2nS12sLHy-RHw&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQERbVKBU5gh2hPs2H5Zxvg1WHIPy4nX6SseAn-YZ9u3w&s=10" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://www.shopmurphy.in/cdn/shop/files/71AnIxgkZHL._SX679_7f9842df-2ce2-47e6-9d72-f4c86d5064c7.jpg?v=1766036461" alt="">
+            </div>
+
+            
+
+        </div>
+    </div>
+
+    
+</body>
+</html>

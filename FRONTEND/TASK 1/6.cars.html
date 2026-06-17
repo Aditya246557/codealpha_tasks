@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars</title>
+    <style>
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(125deg, rgb(133, 69, 12),white , rgb(86, 26, 86));
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0e0e0e;
+    font-size: 50px;
+    
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.image-box{
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    cursor:pointer;
+    background:white;
+}
+
+.image-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:transform 0.5s ease,
+               filter 0.5s ease;
+}
+
+/* Hover Effect */
+.image-box:hover img{
+    transform:scale(1.1);
+    filter:brightness(80%);
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .gallery{
+        grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    }
+
+    .image-box img{
+        height:200px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:28px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .image-box img{
+        height:220px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Cars</h1>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+             <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlPK_MoPTG57Wp_s_WnFgl6bjL378Xb8M6HQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://img.jamesedition.com/listing_images/2026/06/02/22/31/28/321f81f0-1cc5-45a3-b480-26b37c158874/je/760x470xc.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMseZWJ-jaXO2jbnTySgn38zI_3HeJE9nVRQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZCpB_WR7AnlFz0rpksWfwS-KYEVZByvACw&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9euPrxFliI05FrJlg-edCheb0uIbdwIAqAQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJro0A1CWbPg_negbklIsCGvncchxIOLTlQA&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://static-cdn.cars24.com/prod/auto-news24-cms/cars24-blog-images/2026/02/09/4533d794-10b5-4473-96e7-801eff61ca6c-top-11-most-expensive-cars-in-india--price-specification-and-features.webp?w=356&dpr=2.625&optimize=low&format=auto&quality=50" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2024/07/opener-w-Bugatti-3.webp?size=*:675" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://mir-s3-cdn-cf.behance.net/projects/404/e2911a218300469.Y3JvcCw4NjIsNjc1LDE2OCww.png" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://imgd.aeplcdn.com/1280x720/cw/ec/32392/Aston-Martin-DB11-Exterior-115405.jpg?wm=0" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://i.pinimg.com/236x/d5/38/40/d53840ac96e779270d4b98ca2a1aa839.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5lcVpXNO8QP9rquU5NGQBwGLgFAOhxzfAYQ&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://www.motowag.com/wp-content/uploads/2023/01/1969-ford-mustang.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://spn-sta.spinny.com/blog/20230522183738/BMW-M340i-1160x653.webp?compress=true&quality=80&w=1200&dpr=2.6" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/132517/7-series-right-front-three-quarter-2.jpeg?isig=0&q=80" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://images.drivespark.com/img/2016/02/bmw-i8-launch-12-1455284013.jpg" alt="">
+            </div>
+
+             <div class="image-box">
+                <img src="https://www.livemint.com/rf/Image-621x414/LiveMint/Period1/2015/04/15/Photos/car-kzNG--621x414@LiveMint.jpg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://www.carpro.com/hs-fs/hubfs/2023-Chevrolet-Corvette-Z06-credit-chevrolet.jpeg?width=1020&name=2023-Chevrolet-Corvette-Z06-credit-chevrolet.jpeg" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-JjgHoebtMzFjIp6GG1QNc5rmqIDarTdDIg&s" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://img2.carmax.com/assets/70013915/hero.jpg?width=400&height=300" alt="">
+            </div>
+
+            <div class="image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAF1E0mhOdvXLpFRF11poJAgypwwCIa2WYMg&s" alt="">
+            </div>
+
+           
+
+        </div>
+    </div>
+
+    
+</body>
+</html>
